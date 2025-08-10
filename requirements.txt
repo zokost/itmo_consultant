@@ -1,0 +1,44 @@
+# Telegram Bot
+aiogram==3.21.0
+python-telegram-bot==21.5
+
+# Web Scraping & HTTP Requests
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==4.9.3
+
+# Data Processing
+pandas==2.2.2
+numpy==1.24.3
+
+# AI/ML Libraries
+sentence-transformers==2.2.2
+scikit-learn==1.3.2
+openai==1.35.15
+
+# Free LLM APIs
+groq==0.10.0
+google-generativeai==0.8.2
+anthropic==0.35.0
+
+# Database
+sqlalchemy==2.0.31
+sqlite3 # встроено в Python
+
+# Configuration & Environment
+python-dotenv==1.0.1
+configparser # встроено в Python
+
+# Text Processing
+nltk==3.8.1
+spacy==3.7.5
+
+# Logging & Utilities
+colorlog==6.8.2
+tqdm==4.66.4
+
+# Development & Testing
+pytest==7.4.4
+pytest-asyncio==0.21.1
+black==23.12.1
+flake8==7.0.0
